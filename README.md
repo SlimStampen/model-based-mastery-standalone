@@ -25,4 +25,5 @@ This project is co-financed by the National Education Lab AI.
 
 * **Bug reports & feature requests:** Open a [GitHub Issue](../../issues).
 * **General questions & help:** Start a thread in [GitHub Discussions](../../discussions).
+* **Project contributors:** MemoryLab, Utrecht University, Montessori Scholengemeenschap Amsterdam.
 * **Project maintainer:** Maintained by [Maarten van der Velde](https://github.com/maartenvandervelde).
